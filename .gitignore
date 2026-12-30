@@ -1,0 +1,9 @@
+# Exported data and logs hold personal information. Never commit them.
+*.csv
+*logs*
+*.log
+*.zip
+.env
+.env.*
+node_modules/
+.DS_Store
